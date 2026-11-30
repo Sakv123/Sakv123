@@ -8,7 +8,7 @@ Replace anything in [SQUARE BRACKETS]. Repo links for projects only work once th
 **Backend Developer** · Python (Django, DRF) · Java (Spring Boot) · AI/ML Integration
 New Delhi, India · Software Developer at BISAG-N (MeitY, Government of India)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/sakshi-virkhare-3a4941245/])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshi-virkhare-3a4941245/)
 [![Email](https://img.shields.io/badge/Email-sakshivirkhare2@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sakshivirkhare2@gmail.com)
 ![Status](https://img.shields.io/badge/Open%20to-Backend%20Roles-2ea44f?style=flat-square)
 
@@ -48,7 +48,7 @@ class Sakshi:
 | Project | What it does | Stack |
 |---|---|---|
 | **OCR + LLM Document Intelligence** | Django backend that extracts multilingual text from documents and returns structured JSON. Cut manual processing effort by about 60%. | Python, Django, DRF, PostgreSQL, Docker |
-| **NewsScope** | News aggregation backend handling 200+ articles daily, with optimized PostgreSQL search and filtering. | Flask, PostgreSQL, BeautifulSoup |
+| **NewsScope** | News aggregation backend handling 200+ articles daily, with optimized PostgreSQL search and filtering. |  PostgreSQL, BeautifulSoup |
 | **Satellite Image Change Detection** | Fine-tuned CLIP to classify satellite imagery and detect vegetation and construction changes. | Python, CLIP, QGIS |
 | **Real-time Object Detection** | Detection system running at about 30 FPS, integrated with Salesforce CRM for automated tracking and reporting. | OpenCV, TensorFlow, Salesforce |
 | **Spring Boot + React Application** *(in progress)* | Backend REST APIs with controllers, a repository layer and entity models, connected to a React frontend. | Java, Spring Boot, Maven, Redis, React |
