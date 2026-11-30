@@ -3,7 +3,13 @@ SETUP: Create a PUBLIC repo named exactly "Sakv123", add this file as README.md.
 Replace anything in [SQUARE BRACKETS]. Repo links for projects only work once those repos are public.
 -->
 
-# Sakshi Virkhare
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Sakshi%20Virkhare&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer&descAlignY=58&descSize=18" alt="Sakshi Virkhare" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Backend+Developer;Python+%7C+Django+REST+Framework;Java+%7C+Spring+Boot;OCR+%2B+LLM+Integration;Building+secure%2C+scalable+APIs" alt="Typing animation" />
+</p>
 
 **Backend Developer** · Python (Django, DRF) · Java (Spring Boot) · AI/ML Integration
 New Delhi, India · Software Developer at BISAG-N (MeitY, Government of India)
@@ -48,7 +54,7 @@ class Sakshi:
 | Project | What it does | Stack |
 |---|---|---|
 | **OCR + LLM Document Intelligence** | Django backend that extracts multilingual text from documents and returns structured JSON. Cut manual processing effort by about 60%. | Python, Django, DRF, PostgreSQL, Docker |
-| **NewsScope** | News aggregation backend handling 200+ articles daily, with optimized PostgreSQL search and filtering. |  PostgreSQL, BeautifulSoup |
+| **NewsScope** | News aggregation backend handling 200+ articles daily, with optimized PostgreSQL search and filtering. | Flask, PostgreSQL, BeautifulSoup |
 | **Satellite Image Change Detection** | Fine-tuned CLIP to classify satellite imagery and detect vegetation and construction changes. | Python, CLIP, QGIS |
 | **Real-time Object Detection** | Detection system running at about 30 FPS, integrated with Salesforce CRM for automated tracking and reporting. | OpenCV, TensorFlow, Salesforce |
 | **Spring Boot + React Application** *(in progress)* | Backend REST APIs with controllers, a repository layer and entity models, connected to a React frontend. | Java, Spring Boot, Maven, Redis, React |
@@ -68,7 +74,6 @@ Source code: [[repo link]](https://github.com/Sakv123/[repo-name]) *(add links a
 **Frameworks**
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
@@ -133,3 +138,7 @@ Source code: [[repo link]](https://github.com/Sakv123/[repo-name]) *(add links a
 Backend developer roles (Python/Django or Java/Spring Boot) where I can build scalable APIs, work with AI-enabled systems, and keep growing with an engineering team that values clean code and reviews.
 
 <sub>Feel free to reach out by email or LinkedIn.</sub>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="" />
+</p>
